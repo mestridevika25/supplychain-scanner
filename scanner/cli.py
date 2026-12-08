@@ -5,6 +5,7 @@ import sys
 
 import httpx
 
+from .sbom import build_sbom
 from .graph import analyse, build_graph, path_to
 from .osv import fetch_vuln, parse_vuln, query_batch
 from .parser import parse_lockfile
@@ -54,7 +55,7 @@ def scan(lockfile, top=10):
         print(f"   why: {f['reason']}")
         print(f"   via: {f['via']}")
         print(f"   fix: upgrade to {', '.join(f['fixed']) or 'no fix listed'}\n")
-    return project, findings
+    return project, findings, build_sbom(project, packages, direct)
 
 
 def main():
@@ -63,12 +64,17 @@ def main():
     s = sub.add_parser("scan", help="scan a package-lock.json")
     s.add_argument("--lockfile", required=True)
     s.add_argument("--output", help="write full report as JSON")
+    s.add_argument("--sbom", help="write a CycloneDX SBOM to this file")
     s.add_argument("--top", type=int, default=10)
     s.add_argument("--fail-on", type=float, help="exit with error if any risk >= this")
     args = parser.parse_args()
 
-    project, findings = scan(args.lockfile, args.top)
+    project, findings, sbom = scan(args.lockfile, args.top)
 
+    if args.sbom:
+        with open(args.sbom, "w", encoding="utf-8") as f:
+            json.dump(sbom, f, indent=2)
+        print(f"SBOM saved to {args.sbom}")
     if args.output:
         with open(args.output, "w", encoding="utf-8") as f:
             json.dump({"project": project, "findings": findings}, f, indent=2)
