@@ -1,0 +1,1432 @@
+{
+  "project": "my-v0-project",
+  "findings": [
+    {
+      "package": "next",
+      "version": "14.2.33",
+      "vuln_id": "GHSA-2464-fhr4-w9xw",
+      "cves": [],
+      "summary": "Next.js: Unauthenticated Remote Code Execution in Image Optimization API when SVG files are used",
+      "severity": 9.5,
+      "depth": 1,
+      "affected": 0,
+      "dev": false,
+      "via": "next",
+      "fixed": [
+        "15.5.28",
+        "16.4.1"
+      ],
+      "risk": 7.7,
+      "reason": "critical severity, direct dependency"
+    },
+    {
+      "package": "next",
+      "version": "14.2.33",
+      "vuln_id": "GHSA-2xp9-vwfh-vxw4",
+      "cves": [],
+      "summary": "Next.js: Unauthenticated Remote Code Execution in Image Optimization API when AVIF files are used",
+      "severity": 9.5,
+      "depth": 1,
+      "affected": 0,
+      "dev": false,
+      "via": "next",
+      "fixed": [
+        "15.5.24",
+        "16.3.3"
+      ],
+      "risk": 7.7,
+      "reason": "critical severity, direct dependency"
+    },
+    {
+      "package": "next",
+      "version": "14.2.33",
+      "vuln_id": "GHSA-p293-qw3h-jr36",
+      "cves": [
+        "CVE-2026-75604"
+      ],
+      "summary": "Next.js: Unauthenticated Remote Code Execution on windows-hosted servers",
+      "severity": 9.5,
+      "depth": 1,
+      "affected": 0,
+      "dev": false,
+      "via": "next",
+      "fixed": [
+        "15.5.24",
+        "16.3.3"
+      ],
+      "risk": 7.7,
+      "reason": "critical severity, direct dependency"
+    },
+    {
+      "package": "postcss",
+      "version": "8.5.6",
+      "vuln_id": "GHSA-6g55-p6wh-862q",
+      "cves": [
+        "CVE-2026-45623"
+      ],
+      "summary": "PostCSS: Arbitrary file read and information disclosure via attacker-controlled sourceMappingURL in CSS comments",
+      "severity": 7.5,
+      "depth": 1,
+      "affected": 1,
+      "dev": false,
+      "via": "postcss",
+      "fixed": [
+        "8.5.12"
+      ],
+      "risk": 6.7,
+      "reason": "high severity, direct dependency, 1 other packages depend on it"
+    },
+    {
+      "package": "postcss",
+      "version": "8.5.6",
+      "vuln_id": "GHSA-r28c-9q8g-f849",
+      "cves": [
+        "CVE-2026-73646"
+      ],
+      "summary": "PostCSS: Path Traversal in Previous Source Map Auto-Loading (sourceMappingURL) leads to Arbitrary .map File Disclosure",
+      "severity": 7.5,
+      "depth": 1,
+      "affected": 1,
+      "dev": false,
+      "via": "postcss",
+      "fixed": [
+        "8.5.18"
+      ],
+      "risk": 6.7,
+      "reason": "high severity, direct dependency, 1 other packages depend on it"
+    },
+    {
+      "package": "next",
+      "version": "14.2.33",
+      "vuln_id": "GHSA-36qx-fr4f-26g5",
+      "cves": [
+        "CVE-2026-44573"
+      ],
+      "summary": "Next.js has a Middleware / Proxy bypass in Pages Router applications using i18n",
+      "severity": 7.5,
+      "depth": 1,
+      "affected": 0,
+      "dev": false,
+      "via": "next",
+      "fixed": [
+        "15.5.16",
+        "16.2.5"
+      ],
+      "risk": 6.5,
+      "reason": "high severity, direct dependency"
+    },
+    {
+      "package": "next",
+      "version": "14.2.33",
+      "vuln_id": "GHSA-5j59-xgg2-r9c4",
+      "cves": [],
+      "summary": "Next has a Denial of Service with Server Components - Incomplete Fix Follow-Up",
+      "severity": 7.5,
+      "depth": 1,
+      "affected": 0,
+      "dev": false,
+      "via": "next",
+      "fixed": [
+        "14.2.35",
+        "15.0.7",
+        "15.1.11",
+        "15.2.8",
+        "15.3.8",
+        "15.4.10",
+        "15.5.9",
+        "15.6.0-canary.60",
+        "16.0.10",
+        "16.1.0-canary.19"
+      ],
+      "risk": 6.5,
+      "reason": "high severity, direct dependency"
+    },
+    {
+      "package": "next",
+      "version": "14.2.33",
+      "vuln_id": "GHSA-89xv-2m56-2m9x",
+      "cves": [
+        "CVE-2026-64649"
+      ],
+      "summary": "Next.js: Server-Side Request Forgery in Server Actions on custom servers",
+      "severity": 7.5,
+      "depth": 1,
+      "affected": 0,
+      "dev": false,
+      "via": "next",
+      "fixed": [
+        "15.5.21",
+        "16.2.11"
+      ],
+      "risk": 6.5,
+      "reason": "high severity, direct dependency"
+    },
+    {
+      "package": "next",
+      "version": "14.2.33",
+      "vuln_id": "GHSA-8h8q-6873-q5fj",
+      "cves": [],
+      "summary": "Next.js Vulnerable to Denial of Service with Server Components",
+      "severity": 7.5,
+      "depth": 1,
+      "affected": 0,
+      "dev": false,
+      "via": "next",
+      "fixed": [
+        "15.5.16",
+        "16.2.5"
+      ],
+      "risk": 6.5,
+      "reason": "high severity, direct dependency"
+    },
+    {
+      "package": "next",
+      "version": "14.2.33",
+      "vuln_id": "GHSA-c4j6-fc7j-m34r",
+      "cves": [
+        "CVE-2026-44578"
+      ],
+      "summary": "Next.js vulnerable to server-side request forgery in applications using WebSocket upgrades",
+      "severity": 7.5,
+      "depth": 1,
+      "affected": 0,
+      "dev": false,
+      "via": "next",
+      "fixed": [
+        "15.5.16",
+        "16.2.5"
+      ],
+      "risk": 6.5,
+      "reason": "high severity, direct dependency"
+    },
+    {
+      "package": "next",
+      "version": "14.2.33",
+      "vuln_id": "GHSA-h25m-26qc-wcjf",
+      "cves": [],
+      "summary": "Next.js HTTP request deserialization can lead to DoS when using insecure React Server Components",
+      "severity": 7.5,
+      "depth": 1,
+      "affected": 0,
+      "dev": false,
+      "via": "next",
+      "fixed": [
+        "15.0.8",
+        "15.1.12",
+        "15.2.9",
+        "15.3.9",
+        "15.4.11",
+        "15.5.10",
+        "15.6.0-canary.61",
+        "16.0.11",
+        "16.1.5"
+      ],
+      "risk": 6.5,
+      "reason": "high severity, direct dependency"
+    },
+    {
+      "package": "next",
+      "version": "14.2.33",
+      "vuln_id": "GHSA-m99w-x7hq-7vfj",
+      "cves": [
+        "CVE-2026-64641"
+      ],
+      "summary": "Next.js: Denial of Service in App Router using Server Actions",
+      "severity": 7.5,
+      "depth": 1,
+      "affected": 0,
+      "dev": false,
+      "via": "next",
+      "fixed": [
+        "15.5.21",
+        "16.2.11"
+      ],
+      "risk": 6.5,
+      "reason": "high severity, direct dependency"
+    },
+    {
+      "package": "next",
+      "version": "14.2.33",
+      "vuln_id": "GHSA-mwv6-3258-q52c",
+      "cves": [],
+      "summary": "Next Vulnerable to Denial of Service with Server Components",
+      "severity": 7.5,
+      "depth": 1,
+      "affected": 0,
+      "dev": false,
+      "via": "next",
+      "fixed": [
+        "14.2.34",
+        "15.0.6",
+        "15.1.10",
+        "15.2.7",
+        "15.3.7",
+        "15.4.9",
+        "15.5.8",
+        "15.6.0-canary.59",
+        "16.0.9",
+        "16.1.0-canary.17"
+      ],
+      "risk": 6.5,
+      "reason": "high severity, direct dependency"
+    },
+    {
+      "package": "next",
+      "version": "14.2.33",
+      "vuln_id": "GHSA-p3m5-59mp-jv5r",
+      "cves": [
+        "CVE-2026-94482"
+      ],
+      "summary": "Next.js: Denial of Service in App Router using Server Actions",
+      "severity": 7.5,
+      "depth": 1,
+      "affected": 0,
+      "dev": false,
+      "via": "next",
+      "fixed": [
+        "15.5.28",
+        "16.4.1"
+      ],
+      "risk": 6.5,
+      "reason": "high severity, direct dependency"
+    },
+    {
+      "package": "next",
+      "version": "14.2.33",
+      "vuln_id": "GHSA-p9j2-gv94-2wf4",
+      "cves": [
+        "CVE-2026-64645"
+      ],
+      "summary": "Next.js: Server-Side Request Forgery in rewrites via attacker-controlled destination hostname",
+      "severity": 7.5,
+      "depth": 1,
+      "affected": 0,
+      "dev": false,
+      "via": "next",
+      "fixed": [
+        "15.5.21",
+        "16.2.11"
+      ],
+      "risk": 6.5,
+      "reason": "high severity, direct dependency"
+    },
+    {
+      "package": "next",
+      "version": "14.2.33",
+      "vuln_id": "GHSA-q4gf-8mx6-v5v3",
+      "cves": [],
+      "summary": "Next.js has a Denial of Service with Server Components",
+      "severity": 7.5,
+      "depth": 1,
+      "affected": 0,
+      "dev": false,
+      "via": "next",
+      "fixed": [
+        "15.5.15",
+        "16.2.3"
+      ],
+      "risk": 6.5,
+      "reason": "high severity, direct dependency"
+    },
+    {
+      "package": "source-map-js",
+      "version": "1.2.1",
+      "vuln_id": "GHSA-68fv-2mgg-jv7q",
+      "cves": [
+        "CVE-2026-93749"
+      ],
+      "summary": "source-map-js allows event-loop denial of service through indexed source-map section offsets",
+      "severity": 7.5,
+      "depth": 2,
+      "affected": 5,
+      "dev": false,
+      "via": "postcss > source-map-js",
+      "fixed": [
+        "1.2.2"
+      ],
+      "risk": 6.5,
+      "reason": "high severity, hidden 2 levels deep, 5 other packages depend on it"
+    },
+    {
+      "package": "zod",
+      "version": "3.25.67",
+      "vuln_id": "GHSA-mrhx-c7xc-m3w5",
+      "cves": [
+        "CVE-2023-54404"
+      ],
+      "summary": "Zod can exhaust memory while validating oversized constrained collections",
+      "severity": 7.5,
+      "depth": 1,
+      "affected": 0,
+      "dev": false,
+      "via": "zod",
+      "fixed": [
+        "4.6.6"
+      ],
+      "risk": 6.5,
+      "reason": "high severity, direct dependency"
+    },
+    {
+      "package": "nanoid",
+      "version": "3.3.11",
+      "vuln_id": "GHSA-28wg-ghj8-5hjv",
+      "cves": [
+        "CVE-2026-67214"
+      ],
+      "summary": "nanoid: non-secure generators can loop indefinitely with negative size",
+      "severity": 7.5,
+      "depth": 2,
+      "affected": 4,
+      "dev": false,
+      "via": "postcss > nanoid",
+      "fixed": [
+        "3.3.16",
+        "5.1.16"
+      ],
+      "risk": 6.3,
+      "reason": "high severity, hidden 2 levels deep, 4 other packages depend on it"
+    },
+    {
+      "package": "nanoid",
+      "version": "3.3.11",
+      "vuln_id": "GHSA-2v37-7h3g-55p8",
+      "cves": [
+        "CVE-2026-67213"
+      ],
+      "summary": "nanoid: custom generators can loop indefinitely when size is zero",
+      "severity": 7.5,
+      "depth": 2,
+      "affected": 4,
+      "dev": false,
+      "via": "postcss > nanoid",
+      "fixed": [
+        "3.3.18",
+        "5.1.6"
+      ],
+      "risk": 6.3,
+      "reason": "high severity, hidden 2 levels deep, 4 other packages depend on it"
+    },
+    {
+      "package": "nanoid",
+      "version": "3.3.11",
+      "vuln_id": "GHSA-xwg4-73v4-xw9w",
+      "cves": [
+        "CVE-2026-73086"
+      ],
+      "summary": "nanoid: Integer Overflow or Wraparound",
+      "severity": 7.5,
+      "depth": 2,
+      "affected": 4,
+      "dev": false,
+      "via": "postcss > nanoid",
+      "fixed": [
+        "3.3.12",
+        "5.1.11"
+      ],
+      "risk": 6.3,
+      "reason": "high severity, hidden 2 levels deep, 4 other packages depend on it"
+    },
+    {
+      "package": "browserslist",
+      "version": "4.26.2",
+      "vuln_id": "GHSA-73wf-gq98-2v4g",
+      "cves": [
+        "CVE-2026-73088"
+      ],
+      "summary": "Browserslist: Uncaught crash / prototype write via untrusted browserslist-stats.json custom stats (normalizeStats)",
+      "severity": 7.5,
+      "depth": 2,
+      "affected": 1,
+      "dev": false,
+      "via": "autoprefixer > browserslist",
+      "fixed": [
+        "4.28.7"
+      ],
+      "risk": 5.7,
+      "reason": "high severity, hidden 2 levels deep, 1 other packages depend on it"
+    },
+    {
+      "package": "browserslist",
+      "version": "4.26.2",
+      "vuln_id": "GHSA-c83g-rgw3-j3cx",
+      "cves": [
+        "CVE-2026-73089"
+      ],
+      "summary": "Browserslist: Unbounded memory growth (no cache eviction) via distinct query results, leading to eventual OOM",
+      "severity": 7.5,
+      "depth": 2,
+      "affected": 1,
+      "dev": false,
+      "via": "autoprefixer > browserslist",
+      "fixed": [
+        "4.28.7"
+      ],
+      "risk": 5.7,
+      "reason": "high severity, hidden 2 levels deep, 1 other packages depend on it"
+    },
+    {
+      "package": "postcss",
+      "version": "8.4.31",
+      "vuln_id": "GHSA-6g55-p6wh-862q",
+      "cves": [
+        "CVE-2026-45623"
+      ],
+      "summary": "PostCSS: Arbitrary file read and information disclosure via attacker-controlled sourceMappingURL in CSS comments",
+      "severity": 7.5,
+      "depth": 2,
+      "affected": 1,
+      "dev": false,
+      "via": "next > postcss",
+      "fixed": [
+        "8.5.12"
+      ],
+      "risk": 5.7,
+      "reason": "high severity, hidden 2 levels deep, 1 other packages depend on it"
+    },
+    {
+      "package": "postcss",
+      "version": "8.4.31",
+      "vuln_id": "GHSA-r28c-9q8g-f849",
+      "cves": [
+        "CVE-2026-73646"
+      ],
+      "summary": "PostCSS: Path Traversal in Previous Source Map Auto-Loading (sourceMappingURL) leads to Arbitrary .map File Disclosure",
+      "severity": 7.5,
+      "depth": 2,
+      "affected": 1,
+      "dev": false,
+      "via": "next > postcss",
+      "fixed": [
+        "8.5.18"
+      ],
+      "risk": 5.7,
+      "reason": "high severity, hidden 2 levels deep, 1 other packages depend on it"
+    },
+    {
+      "package": "postcss",
+      "version": "8.5.6",
+      "vuln_id": "GHSA-fxqj-rqcc-2cmp",
+      "cves": [
+        "CVE-2026-69153"
+      ],
+      "summary": "PostCSS: incomplete fix of GHSA-6g55-p6wh-862q \u2014 attacker-controlled sourceMappingURL reads arbitrary .map files when `from` is unset",
+      "severity": 5.5,
+      "depth": 1,
+      "affected": 1,
+      "dev": false,
+      "via": "postcss",
+      "fixed": [
+        "8.5.23"
+      ],
+      "risk": 5.5,
+      "reason": "moderate severity, direct dependency, 1 other packages depend on it"
+    },
+    {
+      "package": "postcss",
+      "version": "8.5.6",
+      "vuln_id": "GHSA-qx2v-qp2m-jg93",
+      "cves": [
+        "CVE-2026-41305"
+      ],
+      "summary": "PostCSS has XSS via Unescaped </style> in its CSS Stringify Output",
+      "severity": 5.5,
+      "depth": 1,
+      "affected": 1,
+      "dev": false,
+      "via": "postcss",
+      "fixed": [
+        "8.5.10"
+      ],
+      "risk": 5.5,
+      "reason": "moderate severity, direct dependency, 1 other packages depend on it"
+    },
+    {
+      "package": "next",
+      "version": "14.2.33",
+      "vuln_id": "GHSA-3x4c-7xq6-9pq8",
+      "cves": [
+        "CVE-2026-27980"
+      ],
+      "summary": "Next.js: Unbounded next/image disk cache growth can exhaust storage",
+      "severity": 5.5,
+      "depth": 1,
+      "affected": 0,
+      "dev": false,
+      "via": "next",
+      "fixed": [
+        "15.5.14",
+        "16.1.7"
+      ],
+      "risk": 5.3,
+      "reason": "moderate severity, direct dependency"
+    },
+    {
+      "package": "next",
+      "version": "14.2.33",
+      "vuln_id": "GHSA-4633-3j49-mh5q",
+      "cves": [
+        "CVE-2026-64647"
+      ],
+      "summary": "Next.js: Cache confusion of response bodies for requests with bodies containing invalid UTF-8 byte sequences",
+      "severity": 5.5,
+      "depth": 1,
+      "affected": 0,
+      "dev": false,
+      "via": "next",
+      "fixed": [
+        "15.5.21",
+        "16.2.11"
+      ],
+      "risk": 5.3,
+      "reason": "moderate severity, direct dependency"
+    },
+    {
+      "package": "next",
+      "version": "14.2.33",
+      "vuln_id": "GHSA-4c39-4ccg-62r3",
+      "cves": [
+        "CVE-2026-64646"
+      ],
+      "summary": "Next.js: Unbounded Server Action payload in Edge runtime",
+      "severity": 5.5,
+      "depth": 1,
+      "affected": 0,
+      "dev": false,
+      "via": "next",
+      "fixed": [
+        "15.5.21",
+        "16.2.11"
+      ],
+      "risk": 5.3,
+      "reason": "moderate severity, direct dependency"
+    },
+    {
+      "package": "next",
+      "version": "14.2.33",
+      "vuln_id": "GHSA-68g3-v927-f742",
+      "cves": [
+        "CVE-2026-64648"
+      ],
+      "summary": "Next.js: Cache confusion of response bodies for requests with bodies",
+      "severity": 5.5,
+      "depth": 1,
+      "affected": 0,
+      "dev": false,
+      "via": "next",
+      "fixed": [
+        "15.5.21",
+        "16.2.11"
+      ],
+      "risk": 5.3,
+      "reason": "moderate severity, direct dependency"
+    },
+    {
+      "package": "next",
+      "version": "14.2.33",
+      "vuln_id": "GHSA-955p-x3mx-jcvp",
+      "cves": [
+        "CVE-2026-64643"
+      ],
+      "summary": "Next.js: Unauthenticated disclosure of internal Server Function endpoints",
+      "severity": 5.5,
+      "depth": 1,
+      "affected": 0,
+      "dev": false,
+      "via": "next",
+      "fixed": [
+        "15.5.21",
+        "16.2.11"
+      ],
+      "risk": 5.3,
+      "reason": "moderate severity, direct dependency"
+    },
+    {
+      "package": "next",
+      "version": "14.2.33",
+      "vuln_id": "GHSA-9g9p-9gw9-jx7f",
+      "cves": [
+        "CVE-2025-59471"
+      ],
+      "summary": "Next.js self-hosted applications vulnerable to DoS via Image Optimizer remotePatterns configuration",
+      "severity": 5.5,
+      "depth": 1,
+      "affected": 0,
+      "dev": false,
+      "via": "next",
+      "fixed": [
+        "15.5.10",
+        "16.1.5"
+      ],
+      "risk": 5.3,
+      "reason": "moderate severity, direct dependency"
+    },
+    {
+      "package": "next",
+      "version": "14.2.33",
+      "vuln_id": "GHSA-ffhc-5mcf-pf4q",
+      "cves": [
+        "CVE-2026-44581"
+      ],
+      "summary": "Next.js vulnerable to cross-site scripting in App Router applications using CSP nonces",
+      "severity": 5.5,
+      "depth": 1,
+      "affected": 0,
+      "dev": false,
+      "via": "next",
+      "fixed": [
+        "15.5.16",
+        "16.2.5"
+      ],
+      "risk": 5.3,
+      "reason": "moderate severity, direct dependency"
+    },
+    {
+      "package": "next",
+      "version": "14.2.33",
+      "vuln_id": "GHSA-ggv3-7p47-pfv8",
+      "cves": [
+        "CVE-2026-29057"
+      ],
+      "summary": "Next.js: HTTP request smuggling in rewrites",
+      "severity": 5.5,
+      "depth": 1,
+      "affected": 0,
+      "dev": false,
+      "via": "next",
+      "fixed": [
+        "15.5.13",
+        "16.1.7"
+      ],
+      "risk": 5.3,
+      "reason": "moderate severity, direct dependency"
+    },
+    {
+      "package": "next",
+      "version": "14.2.33",
+      "vuln_id": "GHSA-gx5p-jg67-6x7h",
+      "cves": [
+        "CVE-2026-44580"
+      ],
+      "summary": "Next.js has cross-site scripting in beforeInteractive scripts with untrusted input",
+      "severity": 5.5,
+      "depth": 1,
+      "affected": 0,
+      "dev": false,
+      "via": "next",
+      "fixed": [
+        "15.5.16",
+        "16.2.5"
+      ],
+      "risk": 5.3,
+      "reason": "moderate severity, direct dependency"
+    },
+    {
+      "package": "next",
+      "version": "14.2.33",
+      "vuln_id": "GHSA-h64f-5h5j-jqjh",
+      "cves": [
+        "CVE-2026-44577"
+      ],
+      "summary": "Next.js has a Denial of Service in the Image Optimization API",
+      "severity": 5.5,
+      "depth": 1,
+      "affected": 0,
+      "dev": false,
+      "via": "next",
+      "fixed": [
+        "15.5.16",
+        "16.2.5"
+      ],
+      "risk": 5.3,
+      "reason": "moderate severity, direct dependency"
+    },
+    {
+      "package": "next",
+      "version": "14.2.33",
+      "vuln_id": "GHSA-pc58-hwjq-p385",
+      "cves": [
+        "CVE-2026-119348"
+      ],
+      "summary": "Next.js: Cross-client response injection and disclosure in self-hosted Next.js applications forwarding fetched responses",
+      "severity": 5.5,
+      "depth": 1,
+      "affected": 0,
+      "dev": false,
+      "via": "next",
+      "fixed": [
+        "15.5.29",
+        "16.4.5"
+      ],
+      "risk": 5.3,
+      "reason": "moderate severity, direct dependency"
+    },
+    {
+      "package": "next",
+      "version": "14.2.33",
+      "vuln_id": "GHSA-wfc6-r584-vfw7",
+      "cves": [
+        "CVE-2026-44576"
+      ],
+      "summary": "Next.js vulnerable to cache poisoning in React Server Component responses",
+      "severity": 5.5,
+      "depth": 1,
+      "affected": 0,
+      "dev": false,
+      "via": "next",
+      "fixed": [
+        "15.5.16",
+        "16.2.5"
+      ],
+      "risk": 5.3,
+      "reason": "moderate severity, direct dependency"
+    },
+    {
+      "package": "postcss",
+      "version": "8.4.31",
+      "vuln_id": "GHSA-fxqj-rqcc-2cmp",
+      "cves": [
+        "CVE-2026-69153"
+      ],
+      "summary": "PostCSS: incomplete fix of GHSA-6g55-p6wh-862q \u2014 attacker-controlled sourceMappingURL reads arbitrary .map files when `from` is unset",
+      "severity": 5.5,
+      "depth": 2,
+      "affected": 1,
+      "dev": false,
+      "via": "next > postcss",
+      "fixed": [
+        "8.5.23"
+      ],
+      "risk": 4.5,
+      "reason": "moderate severity, hidden 2 levels deep, 1 other packages depend on it"
+    },
+    {
+      "package": "postcss",
+      "version": "8.4.31",
+      "vuln_id": "GHSA-qx2v-qp2m-jg93",
+      "cves": [
+        "CVE-2026-41305"
+      ],
+      "summary": "PostCSS has XSS via Unescaped </style> in its CSS Stringify Output",
+      "severity": 5.5,
+      "depth": 2,
+      "affected": 1,
+      "dev": false,
+      "via": "next > postcss",
+      "fixed": [
+        "8.5.10"
+      ],
+      "risk": 4.5,
+      "reason": "moderate severity, hidden 2 levels deep, 1 other packages depend on it"
+    },
+    {
+      "package": "baseline-browser-mapping",
+      "version": "2.8.7",
+      "vuln_id": "GHSA-w5vr-8v7q-w6rv",
+      "cves": [
+        "CVE-2026-45819"
+      ],
+      "summary": "baseline-browser-mapping process termination on invalid input causes denial of service",
+      "severity": 5.5,
+      "depth": 3,
+      "affected": 2,
+      "dev": false,
+      "via": "autoprefixer > browserslist > baseline-browser-mapping",
+      "fixed": [
+        "2.11.0"
+      ],
+      "risk": 4.4,
+      "reason": "moderate severity, hidden 3 levels deep, 2 other packages depend on it"
+    },
+    {
+      "package": "next",
+      "version": "14.2.33",
+      "vuln_id": "GHSA-3g8h-86w9-wvmq",
+      "cves": [
+        "CVE-2026-44572"
+      ],
+      "summary": "Next.js's Middleware / Proxy redirects can be cache-poisoned",
+      "severity": 3.0,
+      "depth": 1,
+      "affected": 0,
+      "dev": false,
+      "via": "next",
+      "fixed": [
+        "15.5.16",
+        "16.2.5"
+      ],
+      "risk": 3.8,
+      "reason": "low severity, direct dependency"
+    },
+    {
+      "package": "next",
+      "version": "14.2.33",
+      "vuln_id": "GHSA-vfv6-92ff-j949",
+      "cves": [
+        "CVE-2026-44582"
+      ],
+      "summary": "Next.js vulnerable to cache poisoning via collisions in React Server Component cache-busting",
+      "severity": 3.0,
+      "depth": 1,
+      "affected": 0,
+      "dev": false,
+      "via": "next",
+      "fixed": [
+        "15.5.16",
+        "16.2.5"
+      ],
+      "risk": 3.8,
+      "reason": "low severity, direct dependency"
+    },
+    {
+      "package": "tar",
+      "version": "7.5.1",
+      "vuln_id": "GHSA-23hp-3jrh-7fpw",
+      "cves": [
+        "CVE-2026-59873"
+      ],
+      "summary": "node-tar: Decompression/parse DoS via unlimited input",
+      "severity": 9.5,
+      "depth": 3,
+      "affected": 2,
+      "dev": true,
+      "via": "@tailwindcss/postcss > @tailwindcss/oxide > tar",
+      "fixed": [
+        "7.5.19"
+      ],
+      "risk": 2.7,
+      "reason": "critical severity, hidden 3 levels deep, 2 other packages depend on it, dev-only (lower urgency)"
+    },
+    {
+      "package": "tar",
+      "version": "7.5.1",
+      "vuln_id": "GHSA-343g-5v7x-x325",
+      "cves": [
+        "CVE-2026-140118"
+      ],
+      "summary": "node-tar: Uncapped linkpath drives quadratic getDirs in async path reservation causing uncatchable OOM DoS",
+      "severity": 7.5,
+      "depth": 3,
+      "affected": 2,
+      "dev": true,
+      "via": "@tailwindcss/postcss > @tailwindcss/oxide > tar",
+      "fixed": [
+        "8.0.0"
+      ],
+      "risk": 2.2,
+      "reason": "high severity, hidden 3 levels deep, 2 other packages depend on it, dev-only (lower urgency)"
+    },
+    {
+      "package": "tar",
+      "version": "7.5.1",
+      "vuln_id": "GHSA-34x7-hfp2-rc4v",
+      "cves": [
+        "CVE-2026-24842"
+      ],
+      "summary": "node-tar Vulnerable to Arbitrary File Creation/Overwrite via Hardlink Path Traversal",
+      "severity": 7.5,
+      "depth": 3,
+      "affected": 2,
+      "dev": true,
+      "via": "@tailwindcss/postcss > @tailwindcss/oxide > tar",
+      "fixed": [
+        "7.5.7"
+      ],
+      "risk": 2.2,
+      "reason": "high severity, hidden 3 levels deep, 2 other packages depend on it, dev-only (lower urgency)"
+    },
+    {
+      "package": "tar",
+      "version": "7.5.1",
+      "vuln_id": "GHSA-5qxq-cgm8-6j7r",
+      "cves": [
+        "CVE-2026-140119"
+      ],
+      "summary": "node-tar async extract: deep symlink linkpath reaches quadratic getDirs, causing uncatchable heap-exhaustion DoS",
+      "severity": 7.5,
+      "depth": 3,
+      "affected": 2,
+      "dev": true,
+      "via": "@tailwindcss/postcss > @tailwindcss/oxide > tar",
+      "fixed": [
+        "8.0.0"
+      ],
+      "risk": 2.2,
+      "reason": "high severity, hidden 3 levels deep, 2 other packages depend on it, dev-only (lower urgency)"
+    },
+    {
+      "package": "tar",
+      "version": "7.5.1",
+      "vuln_id": "GHSA-7c32-79xj-j3jp",
+      "cves": [
+        "CVE-2026-140240"
+      ],
+      "summary": "node-tar: A small archive exhausts memory or CPU through path-reservation bookkeeping",
+      "severity": 7.5,
+      "depth": 3,
+      "affected": 2,
+      "dev": true,
+      "via": "@tailwindcss/postcss > @tailwindcss/oxide > tar",
+      "fixed": [
+        "8.0.2"
+      ],
+      "risk": 2.2,
+      "reason": "high severity, hidden 3 levels deep, 2 other packages depend on it, dev-only (lower urgency)"
+    },
+    {
+      "package": "tar",
+      "version": "7.5.1",
+      "vuln_id": "GHSA-83g3-92jg-28cx",
+      "cves": [
+        "CVE-2026-26960"
+      ],
+      "summary": "Arbitrary File Read/Write via Hardlink Target Escape Through Symlink Chain in node-tar Extraction",
+      "severity": 7.5,
+      "depth": 3,
+      "affected": 2,
+      "dev": true,
+      "via": "@tailwindcss/postcss > @tailwindcss/oxide > tar",
+      "fixed": [
+        "7.5.8"
+      ],
+      "risk": 2.2,
+      "reason": "high severity, hidden 3 levels deep, 2 other packages depend on it, dev-only (lower urgency)"
+    },
+    {
+      "package": "tar",
+      "version": "7.5.1",
+      "vuln_id": "GHSA-8qq5-rm4j-mr97",
+      "cves": [
+        "CVE-2026-23745"
+      ],
+      "summary": "node-tar is Vulnerable to Arbitrary File Overwrite and Symlink Poisoning via Insufficient Path Sanitization",
+      "severity": 7.5,
+      "depth": 3,
+      "affected": 2,
+      "dev": true,
+      "via": "@tailwindcss/postcss > @tailwindcss/oxide > tar",
+      "fixed": [
+        "7.5.3"
+      ],
+      "risk": 2.2,
+      "reason": "high severity, hidden 3 levels deep, 2 other packages depend on it, dev-only (lower urgency)"
+    },
+    {
+      "package": "tar",
+      "version": "7.5.1",
+      "vuln_id": "GHSA-8x88-c5mf-7j5w",
+      "cves": [
+        "CVE-2026-59874"
+      ],
+      "summary": "node-tar: Negative tar entry size causes infinite loop in archive replace",
+      "severity": 7.5,
+      "depth": 3,
+      "affected": 2,
+      "dev": true,
+      "via": "@tailwindcss/postcss > @tailwindcss/oxide > tar",
+      "fixed": [
+        "7.5.18"
+      ],
+      "risk": 2.2,
+      "reason": "high severity, hidden 3 levels deep, 2 other packages depend on it, dev-only (lower urgency)"
+    },
+    {
+      "package": "tar",
+      "version": "7.5.1",
+      "vuln_id": "GHSA-9239-v992-p74f",
+      "cves": [
+        "CVE-2026-140229"
+      ],
+      "summary": "node-tar: Denial of service via unbounded memory allocation bypassing maxDecompressionRatio",
+      "severity": 7.5,
+      "depth": 3,
+      "affected": 2,
+      "dev": true,
+      "via": "@tailwindcss/postcss > @tailwindcss/oxide > tar",
+      "fixed": [
+        "8.0.0"
+      ],
+      "risk": 2.2,
+      "reason": "high severity, hidden 3 levels deep, 2 other packages depend on it, dev-only (lower urgency)"
+    },
+    {
+      "package": "tar",
+      "version": "7.5.1",
+      "vuln_id": "GHSA-9hmx-4f52-v64x",
+      "cves": [
+        "CVE-2026-140231"
+      ],
+      "summary": "node-tar: Decompression within the ratio limit is buffered in memory without backpressure, and zero-size entries queue without bound",
+      "severity": 7.5,
+      "depth": 3,
+      "affected": 2,
+      "dev": true,
+      "via": "@tailwindcss/postcss > @tailwindcss/oxide > tar",
+      "fixed": [
+        "8.0.0"
+      ],
+      "risk": 2.2,
+      "reason": "high severity, hidden 3 levels deep, 2 other packages depend on it, dev-only (lower urgency)"
+    },
+    {
+      "package": "tar",
+      "version": "7.5.1",
+      "vuln_id": "GHSA-9ppj-qmqm-q256",
+      "cves": [
+        "CVE-2026-31802"
+      ],
+      "summary": "node-tar Symlink Path Traversal via Drive-Relative Linkpath",
+      "severity": 7.5,
+      "depth": 3,
+      "affected": 2,
+      "dev": true,
+      "via": "@tailwindcss/postcss > @tailwindcss/oxide > tar",
+      "fixed": [
+        "7.5.11"
+      ],
+      "risk": 2.2,
+      "reason": "high severity, hidden 3 levels deep, 2 other packages depend on it, dev-only (lower urgency)"
+    },
+    {
+      "package": "tar",
+      "version": "7.5.1",
+      "vuln_id": "GHSA-ffhw-4r4q-5cwv",
+      "cves": [
+        "CVE-2026-140239"
+      ],
+      "summary": "node-tar: Global PAX extended header injects attacker-controlled linkpath into tar.Parser entries, bypassing strict-mode validation",
+      "severity": 7.5,
+      "depth": 3,
+      "affected": 2,
+      "dev": true,
+      "via": "@tailwindcss/postcss > @tailwindcss/oxide > tar",
+      "fixed": [
+        "8.0.0"
+      ],
+      "risk": 2.2,
+      "reason": "high severity, hidden 3 levels deep, 2 other packages depend on it, dev-only (lower urgency)"
+    },
+    {
+      "package": "tar",
+      "version": "7.5.1",
+      "vuln_id": "GHSA-gvrf-jx37-rjv5",
+      "cves": [
+        "CVE-2026-140247"
+      ],
+      "summary": "node-tar: Symlink linkpath escape check is lexical: '..' after an in-archive symlink creates symlinks outside the extraction directory",
+      "severity": 7.5,
+      "depth": 3,
+      "affected": 2,
+      "dev": true,
+      "via": "@tailwindcss/postcss > @tailwindcss/oxide > tar",
+      "fixed": [
+        "8.0.0"
+      ],
+      "risk": 2.2,
+      "reason": "high severity, hidden 3 levels deep, 2 other packages depend on it, dev-only (lower urgency)"
+    },
+    {
+      "package": "tar",
+      "version": "7.5.1",
+      "vuln_id": "GHSA-hqgx-p3r3-2cfg",
+      "cves": [
+        "CVE-2026-140246"
+      ],
+      "summary": "node-tar: SymbolicLink extraction escapes the extraction directory on non-Windows hosts via a backslash separator differential",
+      "severity": 7.5,
+      "depth": 3,
+      "affected": 2,
+      "dev": true,
+      "via": "@tailwindcss/postcss > @tailwindcss/oxide > tar",
+      "fixed": [
+        "8.0.0"
+      ],
+      "risk": 2.2,
+      "reason": "high severity, hidden 3 levels deep, 2 other packages depend on it, dev-only (lower urgency)"
+    },
+    {
+      "package": "tar",
+      "version": "7.5.1",
+      "vuln_id": "GHSA-mhqm-9wj8-w7r4",
+      "cves": [
+        "CVE-2026-140244"
+      ],
+      "summary": "node-tar: Symlink containment bypass via nested symlink + '..' (lexical linkpath check)",
+      "severity": 7.5,
+      "depth": 3,
+      "affected": 2,
+      "dev": true,
+      "via": "@tailwindcss/postcss > @tailwindcss/oxide > tar",
+      "fixed": [
+        "8.0.0"
+      ],
+      "risk": 2.2,
+      "reason": "high severity, hidden 3 levels deep, 2 other packages depend on it, dev-only (lower urgency)"
+    },
+    {
+      "package": "tar",
+      "version": "7.5.1",
+      "vuln_id": "GHSA-mpg7-vg3p-wc3m",
+      "cves": [
+        "CVE-2026-140238"
+      ],
+      "summary": "node-tar: Newline injection in PAX extended-header records enables entry-attribute forgery (path overwrite \u2192 npm postinstall RCE on Windows)",
+      "severity": 7.5,
+      "depth": 3,
+      "affected": 2,
+      "dev": true,
+      "via": "@tailwindcss/postcss > @tailwindcss/oxide > tar",
+      "fixed": [
+        "8.0.0"
+      ],
+      "risk": 2.2,
+      "reason": "high severity, hidden 3 levels deep, 2 other packages depend on it, dev-only (lower urgency)"
+    },
+    {
+      "package": "tar",
+      "version": "7.5.1",
+      "vuln_id": "GHSA-ph3c-p786-j4rp",
+      "cves": [
+        "CVE-2026-140242"
+      ],
+      "summary": "node-tar: Non-finite PAX size (Infinity) bypasses validation, causing extraction entry loss and an uncaught exception when re-packing",
+      "severity": 7.5,
+      "depth": 3,
+      "affected": 2,
+      "dev": true,
+      "via": "@tailwindcss/postcss > @tailwindcss/oxide > tar",
+      "fixed": [
+        "7.5.24"
+      ],
+      "risk": 2.2,
+      "reason": "high severity, hidden 3 levels deep, 2 other packages depend on it, dev-only (lower urgency)"
+    },
+    {
+      "package": "tar",
+      "version": "7.5.1",
+      "vuln_id": "GHSA-qffp-2rhf-9h96",
+      "cves": [
+        "CVE-2026-29786"
+      ],
+      "summary": "tar has Hardlink Path Traversal via Drive-Relative Linkpath",
+      "severity": 7.5,
+      "depth": 3,
+      "affected": 2,
+      "dev": true,
+      "via": "@tailwindcss/postcss > @tailwindcss/oxide > tar",
+      "fixed": [
+        "7.5.10"
+      ],
+      "risk": 2.2,
+      "reason": "high severity, hidden 3 levels deep, 2 other packages depend on it, dev-only (lower urgency)"
+    },
+    {
+      "package": "tar",
+      "version": "7.5.1",
+      "vuln_id": "GHSA-qv2w-fc3h-pm27",
+      "cves": [
+        "CVE-2026-140236"
+      ],
+      "summary": "node-tar: Archive framing differential from PAX size still being applied to GNU/PAX meta entries via ReadEntry and related size/precedence inconsistencies",
+      "severity": 7.5,
+      "depth": 3,
+      "affected": 2,
+      "dev": true,
+      "via": "@tailwindcss/postcss > @tailwindcss/oxide > tar",
+      "fixed": [
+        "8.0.0"
+      ],
+      "risk": 2.2,
+      "reason": "high severity, hidden 3 levels deep, 2 other packages depend on it, dev-only (lower urgency)"
+    },
+    {
+      "package": "tar",
+      "version": "7.5.1",
+      "vuln_id": "GHSA-r292-9mhp-454m",
+      "cves": [
+        "CVE-2026-73566"
+      ],
+      "summary": "node-tar: Uncontrolled recursion in mapHas/filesFilter allows uncatchable stack-overflow DoS via crafted long-path tar with member selection",
+      "severity": 7.5,
+      "depth": 3,
+      "affected": 2,
+      "dev": true,
+      "via": "@tailwindcss/postcss > @tailwindcss/oxide > tar",
+      "fixed": [
+        "7.5.21"
+      ],
+      "risk": 2.2,
+      "reason": "high severity, hidden 3 levels deep, 2 other packages depend on it, dev-only (lower urgency)"
+    },
+    {
+      "package": "tar",
+      "version": "7.5.1",
+      "vuln_id": "GHSA-r6q2-hw4h-h46w",
+      "cves": [
+        "CVE-2026-23950"
+      ],
+      "summary": "Race Condition in node-tar Path Reservations via Unicode Ligature Collisions on macOS APFS",
+      "severity": 7.5,
+      "depth": 3,
+      "affected": 2,
+      "dev": true,
+      "via": "@tailwindcss/postcss > @tailwindcss/oxide > tar",
+      "fixed": [
+        "7.5.4"
+      ],
+      "risk": 2.2,
+      "reason": "high severity, hidden 3 levels deep, 2 other packages depend on it, dev-only (lower urgency)"
+    },
+    {
+      "package": "tar",
+      "version": "7.5.1",
+      "vuln_id": "GHSA-rgjp-p5j7-w36x",
+      "cves": [
+        "CVE-2026-140235"
+      ],
+      "summary": "node-tar parses PAX extended headers by newline-splitting instead of length-delimiting, causing record dropping and forged-field injection",
+      "severity": 7.5,
+      "depth": 3,
+      "affected": 2,
+      "dev": true,
+      "via": "@tailwindcss/postcss > @tailwindcss/oxide > tar",
+      "fixed": [
+        "8.0.0"
+      ],
+      "risk": 2.2,
+      "reason": "high severity, hidden 3 levels deep, 2 other packages depend on it, dev-only (lower urgency)"
+    },
+    {
+      "package": "tar",
+      "version": "7.5.1",
+      "vuln_id": "GHSA-wpwg-r92p-fjjh",
+      "cves": [
+        "CVE-2026-140234"
+      ],
+      "summary": "node-tar: Incomplete NUL-byte truncation in ustar, GNU, and PAX names causes name differentials and async crashes",
+      "severity": 7.5,
+      "depth": 3,
+      "affected": 2,
+      "dev": true,
+      "via": "@tailwindcss/postcss > @tailwindcss/oxide > tar",
+      "fixed": [
+        "8.0.0"
+      ],
+      "risk": 2.2,
+      "reason": "high severity, hidden 3 levels deep, 2 other packages depend on it, dev-only (lower urgency)"
+    },
+    {
+      "package": "tar",
+      "version": "7.5.1",
+      "vuln_id": "GHSA-xm6h-2993-3ch9",
+      "cves": [
+        "CVE-2026-140230"
+      ],
+      "summary": "node-tar PathReservations.getDirs() quadratic memory amplification via unbounded symlink linkpath depth \u2014 uncatchable OOM process kill",
+      "severity": 7.5,
+      "depth": 3,
+      "affected": 2,
+      "dev": true,
+      "via": "@tailwindcss/postcss > @tailwindcss/oxide > tar",
+      "fixed": [
+        "8.0.0"
+      ],
+      "risk": 2.2,
+      "reason": "high severity, hidden 3 levels deep, 2 other packages depend on it, dev-only (lower urgency)"
+    },
+    {
+      "package": "tar",
+      "version": "7.5.1",
+      "vuln_id": "GHSA-29xp-372q-xqph",
+      "cves": [
+        "CVE-2025-64118"
+      ],
+      "summary": "node-tar has a race condition leading to uninitialized memory exposure",
+      "severity": 5.5,
+      "depth": 3,
+      "affected": 2,
+      "dev": true,
+      "via": "@tailwindcss/postcss > @tailwindcss/oxide > tar",
+      "fixed": [
+        "7.5.2"
+      ],
+      "risk": 1.7,
+      "reason": "moderate severity, hidden 3 levels deep, 2 other packages depend on it, dev-only (lower urgency)"
+    },
+    {
+      "package": "tar",
+      "version": "7.5.1",
+      "vuln_id": "GHSA-gvwx-54wh-qm9j",
+      "cves": [
+        "CVE-2026-59875"
+      ],
+      "summary": "node-tar: Uncaught Exception DoS via NUL byte in PAX path/linkpath records",
+      "severity": 5.5,
+      "depth": 3,
+      "affected": 2,
+      "dev": true,
+      "via": "@tailwindcss/postcss > @tailwindcss/oxide > tar",
+      "fixed": [
+        "7.5.17"
+      ],
+      "risk": 1.7,
+      "reason": "moderate severity, hidden 3 levels deep, 2 other packages depend on it, dev-only (lower urgency)"
+    },
+    {
+      "package": "tar",
+      "version": "7.5.1",
+      "vuln_id": "GHSA-p96f-8xj2-g85p",
+      "cves": [
+        "CVE-2026-140237"
+      ],
+      "summary": "node-tar: ReadEntry pending PAX size reapplication permits metadata-body file smuggling ",
+      "severity": 5.5,
+      "depth": 3,
+      "affected": 2,
+      "dev": true,
+      "via": "@tailwindcss/postcss > @tailwindcss/oxide > tar",
+      "fixed": [
+        "8.0.0"
+      ],
+      "risk": 1.7,
+      "reason": "moderate severity, hidden 3 levels deep, 2 other packages depend on it, dev-only (lower urgency)"
+    },
+    {
+      "package": "tar",
+      "version": "7.5.1",
+      "vuln_id": "GHSA-vmf3-w455-68vh",
+      "cves": [
+        "CVE-2026-53655"
+      ],
+      "summary": "node-tar applies PAX size override to intermediary GNU long-name/long-link headers, causing tar parser interpretation differential (file smuggling)",
+      "severity": 5.5,
+      "depth": 3,
+      "affected": 2,
+      "dev": true,
+      "via": "@tailwindcss/postcss > @tailwindcss/oxide > tar",
+      "fixed": [
+        "7.5.16"
+      ],
+      "risk": 1.7,
+      "reason": "moderate severity, hidden 3 levels deep, 2 other packages depend on it, dev-only (lower urgency)"
+    },
+    {
+      "package": "tar",
+      "version": "7.5.1",
+      "vuln_id": "GHSA-w8wr-v893-vjvp",
+      "cves": [
+        "CVE-2026-59871"
+      ],
+      "summary": "node-tar: Process crash via PAX numeric path type confusion",
+      "severity": 5.5,
+      "depth": 3,
+      "affected": 2,
+      "dev": true,
+      "via": "@tailwindcss/postcss > @tailwindcss/oxide > tar",
+      "fixed": [
+        "7.5.18"
+      ],
+      "risk": 1.7,
+      "reason": "moderate severity, hidden 3 levels deep, 2 other packages depend on it, dev-only (lower urgency)"
+    }
+  ]
+}
