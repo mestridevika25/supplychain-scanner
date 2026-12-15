@@ -1,0 +1,12 @@
+package_roles:
+  server:
+    - next
+  dev_only:
+    - typescript
+    - "@types/*"
+    - tailwindcss
+    - "@tailwindcss/*"
+    - tailwindcss-animate
+    - tw-animate-css
+    - postcss
+    - autoprefixer
