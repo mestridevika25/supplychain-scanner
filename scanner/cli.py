@@ -5,6 +5,7 @@ import sys
 
 import httpx
 
+from .config import ROLE_WEIGHTS, load_config, role_for
 from .graph import analyse, build_graph, path_to
 from .intel import get_epss, get_kev
 from .osv import fetch_vuln, parse_vuln, query_batch
@@ -13,7 +14,7 @@ from .sbom import build_sbom
 from .scoring import explain, risk_score
 
 
-def scan(lockfile, top=10):
+def scan(lockfile, config, top=10):
     project, packages, direct = parse_lockfile(lockfile)
     G = build_graph(packages, direct)
     info = analyse(G)
@@ -22,8 +23,8 @@ def scan(lockfile, top=10):
           f"{len(packages) - len(direct)} hidden)")
 
     findings, cache = [], {}
-    # follow_redirects: the CISA download can redirect
-    with httpx.Client(timeout=30, follow_redirects=True) as client:
+    with httpx.Client(timeout=httpx.Timeout(60.0, connect=20.0),
+                      follow_redirects=True) as client:
         vulnerable = query_batch(packages, client)
         for pid, pkg in packages.items():
             for vid in vulnerable.get((pkg.name, pkg.version), []):
@@ -43,11 +44,11 @@ def scan(lockfile, top=10):
                     "depth": i["depth"],
                     "affected": i["affected"],
                     "dev": pkg.dev,
+                    "role": role_for(pkg.name, pkg.dev, config),
                     "via": path_to(G, pid),
                     "fixed": v["fixed"],
                 })
 
-        # exploit intelligence
         kev = get_kev(client)
         all_cves = sorted({c for f in findings for c in f["cves"]})
         epss = get_epss(all_cves, client) if all_cves else {}
@@ -55,10 +56,11 @@ def scan(lockfile, top=10):
     for f in findings:
         f["kev"] = any(c in kev for c in f["cves"])
         f["epss"] = max((epss.get(c, 0.0) for c in f["cves"]), default=0.0)
+        weight = ROLE_WEIGHTS.get(f["role"], 1.0)
         f["risk"] = risk_score(f["severity"], f["depth"], f["affected"],
-                               f["dev"], f["epss"], f["kev"])
+                               f["epss"], f["kev"], weight)
         f["reason"] = explain(f["severity_label"], f["depth"], f["affected"],
-                              f["dev"], f["epss"], f["kev"])
+                              f["role"], f["epss"], f["kev"])
 
     findings.sort(key=lambda f: f["risk"], reverse=True)
     print(f"Vulnerabilities found: {len(findings)} "
@@ -78,13 +80,15 @@ def main():
     sub = parser.add_subparsers(dest="command", required=True)
     s = sub.add_parser("scan", help="scan a package-lock.json")
     s.add_argument("--lockfile", required=True)
+    s.add_argument("--config", help="path to a .supplychain.yml file")
     s.add_argument("--output", help="write full report as JSON")
     s.add_argument("--sbom", help="write a CycloneDX SBOM to this file")
     s.add_argument("--top", type=int, default=10)
     s.add_argument("--fail-on", type=float, help="exit with error if any risk >= this")
     args = parser.parse_args()
 
-    project, findings, sbom = scan(args.lockfile, args.top)
+    config = load_config(args.config)
+    project, findings, sbom = scan(args.lockfile, config, args.top)
 
     if args.sbom:
         with open(args.sbom, "w", encoding="utf-8") as f:
@@ -96,5 +100,7 @@ def main():
             json.dump({"project": project, "findings": findings}, f, indent=2)
         print(f"Full report saved to {args.output}")
 
-    if args.fail_on is not None and any(f["risk"] >= args.fail_on for f in findings):
+    threshold = args.fail_on if args.fail_on is not None else config.get("fail_on_risk_score")
+    if threshold is not None and any(f["risk"] >= threshold for f in findings):
+        print(f"FAIL: a finding has risk >= {threshold}")
         sys.exit(1)

@@ -1,0 +1,9 @@
+fail_on_risk_score: 9.0
+package_roles:
+  critical:
+    - express        # pretend this handles login, just for the demo
+  server:
+    - next
+  dev_only:
+    - eslint
+    - typescript
